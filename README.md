@@ -6,6 +6,10 @@
 [![GitHub issues](https://img.shields.io/github/issues/Xuwe1Cheng/HowToMarry)](https://github.com/Xuwe1Cheng/HowToMarry/issues)
 ![status](https://img.shields.io/badge/status-draft-orange)
 
+<p align="center">
+  <img src="assets/cover.png" width="720" alt="程序员结婚指南封面" />
+</p>
+
 **从自我提升、寻找伴侣，到恋爱、结婚，再到婚后生活，一份写给程序员的实用指南。**
 
 想找到合适的另一半，程序员或许需要先从改变自己开始。改善形象、锻炼表达、拓展社交，打破刻板印象，让自己变得更有魅力，遇见那个对的人。
@@ -18,7 +22,7 @@
 
 当前版本：v0.1.0（草稿期，内容持续补充中）
 
-> 免责声明：本项目提供的是流程、思路与沟通框架参考，不替代法律、财务、心理、医疗等专业意见。涉及具体法律问题（财产、婚前协议、婚姻登记等）请咨询当地专业人士并以现行法规为准。
+> 声明：涉及具体法律问题（财产、婚前协议、婚姻登记等）请咨询当地专业人士并以现行法规为准。
 
 ## 阅读约定
 
