@@ -13,9 +13,10 @@
 从恋爱、约会、见家长，到求婚、领证、婚礼筹备和婚后生活，这里提供一份完整、实用的结婚指南，将人生大事拆解为清晰的步骤、待办清单和注意事项，帮助你少走弯路。
 
 如果你也是程序员，或者正在经历这些人生阶段，欢迎 Star、Fork 和贡献内容，让这份指南帮助更多人。
-Let's make marriage a well-planned project.
 
-**当前版本：v0.1.0（草稿期，内容持续补充中）**
+**Let's make marriage a well-planned project.**
+
+当前版本：v0.1.0（草稿期，内容持续补充中）
 
 > 免责声明：本项目提供的是流程、思路与沟通框架参考，不替代法律、财务、心理、医疗等专业意见。涉及具体法律问题（财产、婚前协议、婚姻登记等）请咨询当地专业人士并以现行法规为准。
 
@@ -88,8 +89,11 @@ Let's make marriage a well-planned project.
 
 ## 联系我吧
 
+
 项目刚形成，还在完善中~如果你对这个方向感兴趣，欢迎扫码聊聊，一起把它做得更好~
 
 <p style="text-align:center;">
   <img src="assets/wechat-qr.jpg" width="300" alt="微信二维码" />
 </p>
+
+
