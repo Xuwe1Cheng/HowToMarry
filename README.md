@@ -7,7 +7,7 @@
 ![status](https://img.shields.io/badge/status-draft-orange)
 
 <p align="center">
-  <img src="assets/cover.png" width="720" alt="程序员结婚指南封面" />
+  <img src="assets/cover.png" width="700" alt="程序员结婚指南封面" />
 </p>
 
 **从自我提升、寻找伴侣，到恋爱、结婚，再到婚后生活，一份写给程序员的实用指南。**
@@ -15,8 +15,6 @@
 想找到合适的另一半，程序员或许需要先从改变自己开始。改善形象、锻炼表达、拓展社交，打破刻板印象，让自己变得更有魅力，遇见那个对的人。
 
 从恋爱、约会、见家长，到求婚、领证、婚礼筹备和婚后生活，这里提供一份完整、实用的结婚指南，将人生大事拆解为清晰的步骤、待办清单和注意事项，帮助你少走弯路。
-
-如果你也是程序员，或者正在经历这些人生阶段，欢迎 Star、Fork 和贡献内容，让这份指南帮助更多人。
 
 **Let's make marriage a well-planned project.**
 
@@ -96,6 +94,7 @@
 
 项目刚形成，还在完善中&#126;如果你对这个方向感兴趣，欢迎扫码聊聊，一起把它做得更好&#126;
 
+如果你也是程序员，或者正在经历这些人生阶段，欢迎 Star、Fork 和贡献内容，让这份指南帮助更多人。
 
 <p style="text-align:center;">
   <img src="assets/wechat-qr.jpg" width="300" alt="微信二维码" />
