@@ -1,0 +1,7 @@
+.workbuddy/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+node_modules/
+*.log
