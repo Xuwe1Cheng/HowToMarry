@@ -93,4 +93,3 @@ Let's make marriage a well-planned project.
 <p style="text-align:center;">
   <img src="assets/wechat-qr.jpg" width="300" alt="微信二维码" />
 </p>
-
