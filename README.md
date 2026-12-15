@@ -1,5 +1,10 @@
 # 程序员结婚指南
 
+[![License](https://img.shields.io/github/license/Xuwe1Cheng/HowToMarry)](./LICENSE)
+[![GitHub contributors](https://img.shields.io/github/contributors/Xuwe1Cheng/HowToMarry)](https://github.com/Xuwe1Cheng/HowToMarry/graphs/contributors)
+[![GitHub stars](https://img.shields.io/github/stars/Xuwe1Cheng/HowToMarry)](https://github.com/Xuwe1Cheng/HowToMarry/stargazers)
+[![GitHub issues](https://img.shields.io/github/issues/Xuwe1Cheng/HowToMarry)](https://github.com/Xuwe1Cheng/HowToMarry/issues)
+![status](https://img.shields.io/badge/status-draft-orange)
 
 网上关于结婚的攻略，写法千奇百怪：有的只讲情绪，有的只甩清单，经常在关键步骤突然冒出一个没交代过的前置条件。对于习惯了形式语言、依赖明确、步骤可复现的程序员来说，读起来非常难受。
 
